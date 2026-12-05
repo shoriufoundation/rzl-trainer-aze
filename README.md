@@ -3,7 +3,7 @@
 GTA San Andreas üçün **RZL-Trainer** (v5.0.0) modunun **Shoriu Foundation** tərəfindən hazırlanmış rəsmi Azərbaycan dili lokallaşdırması.
 
 ## Quraşdırılma
-1. Bu depodan `Azerbaijani.ini` faylını yükləyin.
+1. Releases menyusundan `Azerbaijani.ini` faylını yükləyin.
 2. Faylı oyunun quraşdırıldığı qovluqdakı aşağıdakı ünvana köçürün:
    ```GTA San Andreas\CLEO\RZL-Trainer\Languages\```
 
